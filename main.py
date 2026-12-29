@@ -29,10 +29,14 @@ D. Emotion Labels
 E. Emotion emojis
 """
 #A. Model Path (BiGRU)
-model_path = "D:\\DeepLearning\\Sentiment Analysis\\Artifacts\\BiGRU_Model.keras"
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+model_path = BASE_DIR / "Artifacts" / "BiGRU_Model.keras"
 
 #B. Tokenizer Path
-tokenizer_path = "D:\\DeepLearning\\Sentiment Analysis\\Artifacts\\tokenizer.pkl"
+tokenizer_path = BASE_DIR / "Artifacts" / "tokenizer.pkl"
 
 #C. Max Sequence Length
 max_sequence_length = 50
